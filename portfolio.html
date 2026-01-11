@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="sk">
+  <head>
+    <title>Portfólio &mdash; WebSolution4you</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link rel="stylesheet" href="css/custom-bs.css">
+    <link rel="stylesheet" href="css/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="fonts/icomoon/style.css">
+    <link rel="stylesheet" href="fonts/line-icons/style.css">
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="css/style.css">    
+  </head>
+  <body>
+
+  <div id="overlayer"></div>
+  <div class="loader">
+    <div class="spinner-border text-primary" role="status">
+      <span class="sr-only">Loading...</span>
+    </div>
+  </div>
+    
+
+<div class="site-wrap">
+
+    <div class="site-mobile-menu site-navbar-target">
+      <div class="site-mobile-menu-header">
+        <div class="site-mobile-menu-close mt-3">
+          <span class="icon-close2 js-menu-toggle"></span>
+        </div>
+      </div>
+      <div class="site-mobile-menu-body"></div>
+    </div> <!-- .site-mobile-menu -->
+    
+
+    <!-- NAVBAR -->
+    <header class="site-navbar mt-3" id="top">
+      <div class="container-fluid">
+        <div class="row align-items-center">
+          <div class="site-logo col-6"><a href="index.html">WebSolution4you</a></div>
+
+          <div class="col-6 text-right d-flex align-items-center justify-content-end">
+            <div class="language-switcher">
+              <a href="#" class="lang-btn active text-white mr-2" data-lang="sk" style="text-decoration: none;">SK</a>
+              <span class="text-white mx-1">|</span>
+              <a href="#" class="lang-btn text-white ml-2" data-lang="en" style="text-decoration: none;">EN</a>
+            </div>
+          </div>
+
+          <nav class="mx-auto site-navigation">
+            <ul class="site-menu js-clone-nav d-none d-lg-block">
+              <li><a href="index.html" class="nav-link" data-translate="nav.home">Domov</a></li>
+              <li><a href="about.html" data-translate="nav.about">O nás</a></li>
+              <li><a href="portfolio.html" class="active" data-translate="nav.portfolio">Portfólio</a></li>
+              <li><a href="services.html" data-translate="nav.services">Služby</a></li>
+              <li><a href="contact.html" data-translate="nav.contact">Kontakt</a></li>
+            </ul>
+          </nav>
+
+          <div class="col-6 site-burger-menu d-block d-lg-none text-right">
+            <a href="#" class="site-menu-toggle js-menu-toggle"><span class="icon-menu h3"></span></a>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- HOME -->
+    <section class="home-section section-hero overlay slanted" id="home-section">
+
+      <div class="container">
+        <div class="row align-items-center justify-content-center">
+          <div class="col-md-8 text-center">
+            <h1 data-translate="portfolio.title">Portfólio</h1>
+            <div class="mx-auto w-75">
+              <p data-translate="portfolio.subtitle">Naše najnovšie projekty a práce</p>
+            </div>
+          </div>
+        </div>
+      </div>
+        
+      <!-- VIDEO -->
+      <div class="video-container">
+        <video autoplay loop="true">
+          <source type="video/mp4" src="videos/video.mp4">
+        </video>
+      </div>
+
+      <a href="#next-section" class="smoothscroll scroll-button">
+        <span class=" icon-keyboard_arrow_down"></span>
+      </a>
+
+    </section>
+
+    <section class="site-section block__62272" id="next-section">
+      
+
+      <div class="container">
+
+        
+        <div class="row justify-content-center mb-5" data-aos="fade-up">
+          <div id="filters" class="filters text-center button-group col-md-7">
+            <button class="btn btn-primary active" data-filter="*" data-translate="portfolio.filter.all">Všetko</button>
+            <button class="btn btn-primary" data-filter=".web" data-translate="portfolio.filter.web">Web</button>
+          </div>
+        </div>  
+        
+        <div id="posts" class="row no-gutter">
+          <div class="item web col-6 col-sm-6 col-md-6 col-lg-4 col-xl-4 mb-4">
+            <a href="https://www.nhlpro.sk" target="_blank" class="item-wrap">
+              <span class="icon-add"></span>
+              <img class="img-fluid" src="images/nhlscreen.png" alt="NHL Pro - Hokejová platforma">
+              <div class="item-overlay">
+                <h4>NHL Pro</h4>
+                <p data-translate="portfolio.nhlpro">Hokejová platforma</p>
+              </div>
+            </a>
+          </div>
+          <div class="item web col-6 col-sm-6 col-md-6 col-lg-4 col-xl-4 mb-4">
+            <a href="https://www.fplstudio.com" target="_blank" class="item-wrap">
+              <span class="icon-add"></span>
+              <img class="img-fluid" src="images/fplscreen.png" alt="FPL Studio - Fantasy Premier League">
+              <div class="item-overlay">
+                <h4>FPL Studio</h4>
+                <p data-translate="portfolio.fplstudio">Fantasy Premier League</p>
+              </div>
+            </a>
+          </div>
+          <div class="item web col-6 col-sm-6 col-md-6 col-lg-4 col-xl-4 mb-4">
+            <a href="https://websolution4you.github.io/PlanetaLevoca" target="_blank" class="item-wrap">
+              <span class="icon-add"></span>
+              <img class="img-fluid" src="images/planetascreen.png" alt="Planéta Levoča - Reštaurácia">
+              <div class="item-overlay">
+                <h4>Planéta Levoča</h4>
+                <p data-translate="portfolio.planeta">Moderný dizajn pre Vašu reštauráciu</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <footer class="site-footer slanted-footer">
+
+      <a href="#top" class="smoothscroll scroll-top">
+        <span class="icon-keyboard_arrow_up"></span>
+      </a>
+
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <h3 data-translate="footer.services">Služby</h3>
+            <ul class="list-unstyled">
+              <li><a href="services.html" data-translate="footer.webdesign">Tvorba webstránok</a></li>
+              <li><a href="services.html" data-translate="footer.programming">Programovanie</a></li>
+              <li><a href="services.html" data-translate="footer.data">Data Inžinierstvo</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <h3 data-translate="footer.company">Firma</h3>
+            <ul class="list-unstyled">
+              <li><a href="about.html" data-translate="footer.about">O nás</a></li>
+              <li><a href="portfolio.html" data-translate="footer.portfolio">Portfólio</a></li>
+              <li><a href="contact.html" data-translate="footer.contact">Kontakt</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <h3 data-translate="footer.portfolio.title">Naše projekty</h3>
+            <ul class="list-unstyled">
+              <li><a href="https://www.nhlpro.sk" target="_blank">NHL Pro</a></li>
+              <li><a href="https://www.fplstudio.com" target="_blank">FPL Studio</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <h3 data-translate="footer.contact">Kontakt</h3>
+            <div class="footer-social">
+              <a href="#"><span class="icon-facebook"></span></a>
+              <a href="#"><span class="icon-linkedin"></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="row text-center">
+          <div class="col-12">
+            <p class="copyright"><small class="block">
+            Copyright &copy;<script>document.write(new Date().getFullYear());</script> WebSolution4you. <span data-translate="footer.rights">Všetky práva vyhradené</span>.
+            </small></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  
+  </div>
+
+    <!-- SCRIPTS -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="js/stickyfill.min.js"></script>
+    <script src="js/jquery.fancybox.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    
+    <script src="js/custom.js"></script>
+    <script src="js/language.js"></script>
+  </body>
+</html>
